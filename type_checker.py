@@ -233,9 +233,3 @@ global_env = Environment({
     "push": FunctionType([ListType(AnyType()), AnyType()], EmptyType()),
     "type": FunctionType([AnyType()], StringType())
 })
-
-def main():
-    pass
-
-if (__name__ == "__main__"):
-    main()
