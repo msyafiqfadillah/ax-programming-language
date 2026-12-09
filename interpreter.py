@@ -287,7 +287,7 @@ global_env = Environment({
     "show": BuiltinValue(lambda *args : print(*args)),
     "length": BuiltinValue(lambda arg : len(arg.value)),
     "push": BuiltinValue(push),
-    "type": BuiltinValue(lambda arg : arg.type)
+    "type": BuiltinValue(lambda arg : str(arg.type))
 })
 
 

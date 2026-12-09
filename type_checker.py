@@ -227,7 +227,12 @@ class TypeChecker:
             case "EMPTY":
                 return EmptyType()
 
-global_env = Environment({})
+global_env = Environment({
+    "show": FunctionType([AnyType()], EmptyType()),
+    "length": FunctionType([ListType(AnyType())], NumberType()),
+    "push": FunctionType([ListType(AnyType()), AnyType()], EmptyType()),
+    "type": FunctionType([AnyType()], StringType())
+})
 
 def main():
     pass
