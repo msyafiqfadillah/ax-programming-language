@@ -189,31 +189,3 @@ class Scanner:
                 pass
 
         return self.token_streams
-
-
-def main() :
-    scanner = Scanner()
-
-    # sample = '''
-    #     prc foo(param_1, param_2) {
-    #         var new_x = 12
-    #         set new_x = 99
-    #         set new_x = (new_x + 2) * 99
-    #     }
-
-    #     foo()
-    # '''
-
-    sample = '''
-        var x: number = prc (p1: number, p2: string): list[any] {
-            return [p1, p2]
-        }()
-    '''
-
-    tokens = scanner.scans(sample)
-
-    print(tokens)
-
-
-if __name__ == "__main__":
-    main()
