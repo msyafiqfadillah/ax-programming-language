@@ -28,6 +28,5 @@ class Keywords:
             cls.FALSE,
             cls.UNDEFINED,
             cls.CONTINUE,
-            cls.BREAK,
-            # cls.VOID
+            cls.BREAK
         }
