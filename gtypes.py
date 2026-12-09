@@ -144,10 +144,3 @@ def unify_types(types):
         return HashmapType(unify_types([t.type for t in types]))
 
     return AnyType()
-
-
-if (__name__ == "__main__"):
-    x = FunctionType([ ListType(NumberType()) ], NumberType())
-    y = FunctionType([ ListType(NumberType()), NumberType() ], NumberType())
-
-    print(x.is_assignable(y))

@@ -285,7 +285,7 @@ def push(list_value, *args):
 
 global_env = Environment({
     "show": BuiltinValue(lambda *args : print(*args)),
-    "length": BuiltinValue(lambda arg : len(arg.value)),
+    "length": BuiltinValue(lambda arg : NumberValue(len(arg.value))),
     "push": BuiltinValue(push),
-    "type": BuiltinValue(lambda arg : str(arg.type))
+    "type": BuiltinValue(lambda arg : StringValue(str(arg.type)))
 })

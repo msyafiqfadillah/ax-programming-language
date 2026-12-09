@@ -187,26 +187,3 @@ class EmptyValue(Value):
 
     def __hash__(self):
         return hash(self.value)
-
-if (__name__ == "__main__"):
-    # x = HashmapValue({
-    #         "a" : ListValue([ NumberValue(123), NumberValue(999) ]),
-    #         "b" : ListValue([ HashmapValue({ "a": NumberValue(123), "b": NumberValue(999) }) ])
-    #     })
-
-    # x = ListValue([
-    #     ListValue([ ListValue([ NumberValue(123), NumberValue(999) ]) ]),
-    #     ListValue([ ListValue([ StringValue(888), NumberValue(111) ]) ])
-    # ])
-
-    # x = ListValue([
-    #     HashmapValue({ "a": NumberValue(123), "b": NumberValue(999) }),
-    #     HashmapValue({ "a": NumberValue(123), "b": NumberValue(999) })
-    # ])
-
-    # x = FunctionValue([
-    #     NumberValue(123), NumberValue(999)
-    # ], { "return 123" }, {})
-
-    # print(x.type)
-    pass
